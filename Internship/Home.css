@@ -1,0 +1,141 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+body{
+    background-image: url(./bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1); /* change 0.4 to darker/lighter */
+     z-index: -1;  /* keep it behind content */
+}
+.navbar{
+   width: auto;
+   min-height: 60px;
+   background: linear-gradient(150deg, rgb(117, 0, 0), rgb(43, 43, 43) );
+   padding: 5px; 
+
+}
+.navbar h3{
+    color: white;
+    padding-top: 5px;
+    padding-left: 10px;
+    font-size: 40px;
+}
+/* .link{
+    display:flex
+}
+.link h2{
+    margin-left: 22px;
+    font-size: 90px;
+    color:whitesmoke;
+    animation:changecolor 5s infinite;
+}
+@keyframes changecolor {
+    from{
+        color:whitesmoke;
+    }
+    to{
+        color:rgb(184, 0, 0);
+    }
+}
+p{
+    margin-left: 55px;
+    padding-left: 50px;
+    display: flex;
+    font-size: 75px;
+    margin-top: 15px;
+    color:whitesmoke;
+    
+}
+.btn{
+    display: flex;
+    flex:1;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 40px;
+    border-radius: 5px;
+    gap: 35px;
+    margin-left: 450px;
+    /* margin-top: 5px; 
+    margin-bottom: 150px;
+    
+    /*display: flex;
+    gap: 20px; 
+
+}
+.btn button{
+    padding: 10px 20px;
+    background-color: #ffffff;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight:500;
+    transition: 0.3s ease-in-out;
+}
+.btn button:hover {
+    background-color:rgb(117, 0, 0);
+    transform: scale(1.05);
+} */
+ .hero {
+    height: calc(100vh - 60px);  /* full screen except navbar */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* center top-bottom */
+    align-items: center;       /* center left-right */
+    text-align: center;
+    gap: 20px;
+    padding: 2px;
+}
+
+.hero h2 {
+    font-size: 80px;
+    color: whitesmoke;
+    animation: changecolor 5s infinite;
+}
+
+.hero p {
+    font-size: 60px;
+    color:gold;
+}
+
+.btn {
+    display: flex;
+    gap: 25px;
+}
+
+.btn button {
+    padding: 10px 25px;
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: 550;
+    transition: 0.3s;
+}
+
+.btn button:hover {
+    background-color: rgb(117, 0, 0);
+    color: white;
+    transform: scale(1.05);
+}
